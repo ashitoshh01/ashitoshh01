@@ -37,7 +37,7 @@ I build and ship **full-stack applications, backend systems, AI-powered products
 Currently pursuing my **Third Year B.Tech in Computer Science Engineering** with a **CGPA of 8.6/10**.
 
 ```text
-🎓  Computer Science Engineering
+
 💻  Full-Stack & Backend Development
 🤖  Applied AI / ML
 ⚡  Real-Time Systems
